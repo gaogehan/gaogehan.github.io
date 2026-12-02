@@ -81,6 +81,8 @@ updatePapers();
 
 const travelMap = document.getElementById('travel-map');
 const overview = travelMap.getAttribute('viewBox');
+const overviewLabel = travelMap.getAttribute('aria-label');
+const countryLabels = travelMap.querySelector('.country-labels');
 const cityPins = [...travelMap.querySelectorAll('circle')];
 const cityControls = document.querySelector('.map-controls');
 const cityButtons = [...cityControls.querySelectorAll('button')];
@@ -92,7 +94,8 @@ cityControls.addEventListener('click', event => {
   const x = Number(pin?.getAttribute('cx'));
   const y = Number(pin?.getAttribute('cy'));
   travelMap.setAttribute('viewBox', pin ? [x - 4, y - 1.49, 8, 2.98].join(' ') : overview);
-  travelMap.setAttribute('aria-label', pin ? button.textContent : 'World map of my travel footprints');
+  travelMap.setAttribute('aria-label', pin ? button.textContent : overviewLabel);
+  countryLabels.style.display = pin ? 'none' : '';
   for (const marker of cityPins) {
     marker.setAttribute('r', pin ? (marker === pin ? 0.09 : 0.04) : 1.1);
   }
