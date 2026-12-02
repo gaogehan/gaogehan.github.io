@@ -20,3 +20,14 @@ nav div a{color:var(--ink);padding:4px 0;border-bottom:2px solid transparent}
 nav div a[aria-current="location"]{color:var(--green);border-bottom-color:currentColor}
 main [id]{scroll-margin-top:82px}
 @media(max-width:560px){nav{flex-wrap:wrap;gap:2px;padding:8px 0}nav div{width:100%;gap:clamp(8px,3vw,16px);flex-wrap:wrap}main [id]{scroll-margin-top:100px}}
+
+/* The three career milestones share a continuous horizontal date axis. */
+.timeline-scroll{overflow-x:auto;padding-bottom:8px}
+#experience ol{display:grid;grid-template-columns:repeat(3,minmax(210px,1fr));list-style:none;margin:0;padding:0}
+#experience li{display:grid;position:relative;grid-template-columns:1fr;grid-template-rows:26px 70px auto;gap:0;align-items:center;padding:0 18px 0 0;border:0}
+#experience li::before{content:"";position:absolute;top:26px;left:0;right:0;border-top:2px solid #b5caba}
+#experience li:last-child::before{right:auto;width:5px}
+#experience li::after{content:"";position:absolute;left:0;top:22px;width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px var(--paper)}
+#experience li small{grid-area:1/1;margin:0;align-self:start}
+#experience li .org-logo{grid-area:2/1;align-self:end;width:110px;height:46px;object-position:left center}
+#experience li div{grid-area:3/1;align-self:start;margin-top:8px}
