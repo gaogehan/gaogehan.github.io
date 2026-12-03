@@ -48,3 +48,19 @@ main [id]{scroll-margin-top:82px}
 :root[data-theme="dark"] #venues span { background: #263b30; }
 :root[data-theme="dark"] :is(#filters, .map-controls) button[aria-pressed="true"] { color: #1b2420; }
 :root[data-theme="dark"] .theme-toggle { background: #304839; }
+
+.research-visual {
+  display: block;
+  margin-inline: auto;
+  max-width: 992px;
+}
+
+.research-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 720px) {
+  .research-visual { max-width: 440px; }
+}
