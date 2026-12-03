@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="348" height="642" viewBox="0 0 348 642" role="img" aria-label="Physical AI research directions">
 <defs>
- <radialGradient id="bg"><stop stop-color="#eef4e9"/><stop offset="1" stop-color="#fafbf7"/></radialGradient>
- <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#708779" opacity=".13"/></pattern>
+ <radialGradient id="bg"><stop stop-color="#edf2e9"/><stop offset="1" stop-color="#fafbf7"/></radialGradient>
+ <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#708779" opacity=".09"/></pattern>
  <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="m1 1 6 3-6 3" fill="none" stroke="#196848"/></marker>
- <g id="cube"><path d="m0 15 34-15 34 15-34 16z" fill="#98551a"/><path d="M0 15v38l34 16V31z" fill="#cb8f57"/><path d="M34 31l34-16v38L34 69z" fill="#966144"/></g>
+ <g id="cube"><path d="m0 15 34-15 34 15-34 16z" fill="#98551a"/><path d="M0 15v38l34 16V31z" fill="#cf9c70"/><path d="M34 31l34-16v38L34 69z" fill="#a47252"/></g>
 </defs>
 <rect width="348" height="642" rx="22" fill="url(#bg)"/>
 <rect x="6" y="6" width="336" height="630" rx="17" fill="url(#dots)"/>
-<g font-family="system-ui,sans-serif" fill="#202d28">
+<g font-family="Inter, Helvetica Neue, Arial, sans-serif" fill="#202d28">
 <g transform="translate(-254 -146) scale(.8)"> <path d="m347 369 185-76 191 81-184 82z" fill="#dfeadf" stroke="#9bb2a3"/>
  <path d="m393 350 191 83m-144-102 189 82m-143-101 191 81m-282-5 186-76m-140 95 187-77m-140 97 187-79" fill="none" stroke="#a9bdb0" opacity=".55"/>
  <path d="M464 245 576 296 576 349Z" fill="#196848" fill-opacity=".08" stroke="#196848" stroke-opacity=".45" stroke-dasharray="4 5"/>
@@ -28,7 +28,7 @@
  <rect x="437" y="291" width="14" height="18" rx="3" fill="#d9e8eb" stroke="#315d83"/>
  <path d="m532 338 10 3m-8-8 10 4" stroke="#98551a" stroke-width="3" stroke-linecap="round"/>
  <path d="M501 357q35 16 67-10" fill="none" stroke="#315d83" stroke-width="2" stroke-dasharray="5 5"/>
- <g font-size="12">
+ <g font-size="13">
    <text x="411" y="212" fill="#196848">Ego camera</text>
    <text x="362" y="274" fill="#315d83">IMU + pose</text>
    <path d="m412 277 25 17" fill="none" stroke="#315d83" stroke-width="1"/>
@@ -42,23 +42,23 @@
  <text x="550" y="378" font-size="13" fill="#98551a">Contact</text>
 </g>
 <g transform="translate(28 225)">
- <rect width="292" height="112" rx="14" fill="#f8faf5" stroke="#aebfb0"/>
- <text x="16" y="27" fill="#196848" font-size="13" font-weight="700" letter-spacing="2">PERCEIVE</text>
+ <rect width="292" height="112" rx="14" fill="#fcfdf9" stroke="#bfcdc0"/>
+ <text x="16" y="27" fill="#196848" font-size="13" font-weight="700" letter-spacing="1.45">PERCEIVE</text>
  <g transform="translate(-9 -9)" fill="none" stroke="#196848" stroke-width="1.6" stroke-linejoin="round"><path d="M263 31q12-14 24 0-12 14-24 0Z"/><circle cx="275" cy="31" r="3"/></g>
- <text x="16" y="53" font-size="16" font-weight="650">Egocentric Multimodal Learning</text>
- <text x="16" y="77" font-size="14" fill="#405a4d">Ego vision, touch, IMU and pose<tspan x="16" dy="18">describe the robot and its scene.</tspan></text>
+ <text x="16" y="53" font-size="16" font-weight="700">Egocentric Multimodal Learning</text>
+ <text x="16" y="77" font-size="14" fill="#43584c">Ego vision, touch, IMU and pose<tspan x="16" dy="18">describe the robot and its scene.</tspan></text>
  </g><path d="M174 340v16" fill="none" stroke="#196848" marker-end="url(#arrow)"/><g transform="translate(28 361)">
- <rect width="292" height="112" rx="14" fill="#f8faf5" stroke="#aebfb0"/>
- <text x="16" y="27" fill="#98551a" font-size="13" font-weight="700" letter-spacing="2">FORECAST</text>
+ <rect width="292" height="112" rx="14" fill="#fcfdf9" stroke="#bfcdc0"/>
+ <text x="16" y="27" fill="#98551a" font-size="13" font-weight="700" letter-spacing="1.45">FORECAST</text>
  <g transform="translate(-9 -9)" fill="none" stroke="#98551a" stroke-width="1.6" stroke-linejoin="round"><path d="m263 37 8-8 6 4 10-11m-6 0h6v6"/></g>
- <text x="16" y="53" font-size="16" font-weight="650">Embodied AI &amp; World Models</text>
- <text x="16" y="77" font-size="14" fill="#405a4d">Anticipate contact and how<tspan x="16" dy="18">the scene will change.</tspan></text>
+ <text x="16" y="53" font-size="16" font-weight="700">Embodied AI &amp; World Models</text>
+ <text x="16" y="77" font-size="14" fill="#43584c">Anticipate contact and how<tspan x="16" dy="18">the scene will change.</tspan></text>
  </g><path d="M174 476v16" fill="none" stroke="#196848" marker-end="url(#arrow)"/><g transform="translate(28 497)">
- <rect width="292" height="112" rx="14" fill="#f8faf5" stroke="#aebfb0"/>
- <text x="16" y="27" fill="#315d83" font-size="13" font-weight="700" letter-spacing="2">ACT</text>
+ <rect width="292" height="112" rx="14" fill="#fcfdf9" stroke="#bfcdc0"/>
+ <text x="16" y="27" fill="#315d83" font-size="13" font-weight="700" letter-spacing="1.45">ACT</text>
  <g transform="translate(-9 -9)" fill="none" stroke="#315d83" stroke-width="1.6" stroke-linejoin="round"><path d="m263 38 8-12 9 6 8-10"/><circle cx="271" cy="26" r="2"/></g>
- <text x="16" y="53" font-size="16" font-weight="650">Human Motion &amp; Interaction</text>
- <text x="16" y="77" font-size="14" fill="#405a4d">Generate and control<tspan x="16" dy="18">physically plausible motion.</tspan></text>
+ <text x="16" y="53" font-size="16" font-weight="700">Human Motion &amp; Interaction</text>
+ <text x="16" y="77" font-size="14" fill="#43584c">Generate and control<tspan x="16" dy="18">physically plausible motion.</tspan></text>
  </g>
 <path d="M174 609v10H17V281h8" fill="none" stroke="#196848" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
 </g>

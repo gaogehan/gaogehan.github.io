@@ -2,20 +2,20 @@
 <title id="title">Physical AI — from observation to contact</title>
 <desc id="desc">Three research directions illustrated through one hand–object interaction. A humanoid robot observes through a head-mounted ego camera, fingertip tactile sensors, IMU and body pose, embodied world models forecast contact, and human motion research generates and controls the reach.</desc>
 <defs>
- <radialGradient id="bg"><stop stop-color="#eef4e9"/><stop offset="1" stop-color="#fafbf7"/></radialGradient>
- <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#708779" opacity=".13"/></pattern>
+ <radialGradient id="bg"><stop stop-color="#edf2e9"/><stop offset="1" stop-color="#fafbf7"/></radialGradient>
+ <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#708779" opacity=".09"/></pattern>
  <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="m1 1 6 3-6 3" fill="none" stroke="#196848"/></marker>
- <g id="cube"><path d="m0 15 34-15 34 15-34 16z" fill="#98551a"/><path d="M0 15v38l34 16V31z" fill="#cb8f57"/><path d="M34 31l34-16v38L34 69z" fill="#966144"/></g>
+ <g id="cube"><path d="m0 15 34-15 34 15-34 16z" fill="#98551a"/><path d="M0 15v38l34 16V31z" fill="#cf9c70"/><path d="M34 31l34-16v38L34 69z" fill="#a47252"/></g>
 </defs>
 <rect x="44" y="129" width="992" height="428" rx="28" fill="url(#bg)"/>
 <rect x="51" y="137" width="978" height="412" rx="20" fill="url(#dots)"/>
-<g font-family="system-ui,sans-serif" fill="#202d28">
- <g fill="#f8faf5" stroke="#aebfb0">
+<g font-family="Inter, Helvetica Neue, Arial, sans-serif" fill="#202d28">
+ <g fill="#fcfdf9" stroke="#bfcdc0">
   <rect x="62" y="177" width="254" height="143" rx="14"/>
   <rect x="756" y="147" width="262" height="131" rx="14"/>
   <rect x="756" y="362" width="262" height="131" rx="14"/>
  </g>
- <g font-size="13" font-weight="700" letter-spacing="2">
+ <g font-size="13" font-weight="700" letter-spacing="1.45">
   <text x="83" y="206" fill="#196848">PERCEIVE</text>
   <text x="777" y="176" fill="#98551a">FORECAST</text>
   <text x="777" y="391" fill="#315d83">ACT</text>
@@ -28,16 +28,16 @@
    <path d="M462 218l12-10 13 5 11-14m-9 0h9v9" stroke-dasharray="4 4"/>
   </g>
   <g stroke="#315d83" transform="translate(982 387) scale(.65) translate(-798 -210)">
-   <path d="M777 223l13-18 14 8 12-13"/><circle cx="790" cy="205" r="3" fill="#f8faf5"/>
+   <path d="M777 223l13-18 14 8 12-13"/><circle cx="790" cy="205" r="3" fill="#fcfdf9"/>
    <rect x="814" y="189" width="10" height="10" rx="2" fill="#98551a" stroke="none"/>
   </g>
  </g>
- <g font-size="17" font-weight="650">
+ <g font-size="17" font-weight="700">
   <text x="83" y="234">Egocentric<tspan x="83" dy="21">Multimodal Learning</tspan></text>
   <text x="777" y="207">Embodied AI &amp; World Models</text>
   <text x="777" y="422">Human Motion &amp; Interaction</text>
  </g>
- <g font-size="14" fill="#405a4d">
+ <g font-size="14" fill="#43584c">
   <text x="83" y="282">Ego vision, touch, IMU and pose</text><text x="83" y="303">describe the robot and its scene.</text>
   <text x="777" y="237">Anticipate contact and how<tspan x="777" dy="20">the scene will change.</tspan></text>
   <text x="777" y="452">Generate and control<tspan x="777" dy="20">physically plausible motion.</tspan></text>
@@ -65,7 +65,7 @@
  <rect x="437" y="291" width="14" height="18" rx="3" fill="#d9e8eb" stroke="#315d83"/>
  <path d="m532 338 10 3m-8-8 10 4" stroke="#98551a" stroke-width="3" stroke-linecap="round"/>
  <path d="M501 357q35 16 67-10" fill="none" stroke="#315d83" stroke-width="2" stroke-dasharray="5 5"/>
- <g font-size="12">
+ <g font-size="13">
    <text x="411" y="212" fill="#196848">Ego camera</text>
    <text x="362" y="274" fill="#315d83">IMU + pose</text>
    <path d="m412 277 25 17" fill="none" stroke="#315d83" stroke-width="1"/>
