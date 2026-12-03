@@ -1,11 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="992" height="428" viewBox="44 129 992 428" role="img" aria-labelledby="title desc">
-<title id="title">Physical AI — from observation to contact</title>
+<title id="title">Physical AI — from observation to precision manipulation</title>
 <desc id="desc">Three research directions illustrated through one hand–object interaction. A humanoid robot observes through a head-mounted ego camera, fingertip tactile sensors, IMU and body pose, embodied world models forecast contact, and human motion research generates and controls the reach.</desc>
 <defs>
  <radialGradient id="bg"><stop stop-color="#edf2e9"/><stop offset="1" stop-color="#fafbf7"/></radialGradient>
  <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#708779" opacity=".09"/></pattern>
  <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="m1 1 6 3-6 3" fill="none" stroke="#196848"/></marker>
- <g id="cube"><path d="m0 15 34-15 34 15-34 16z" fill="#98551a"/><path d="M0 15v38l34 16V31z" fill="#cf9c70"/><path d="M34 31l34-16v38L34 69z" fill="#a47252"/></g>
+  <linearGradient id="armor" x2="0.9" y2="1">
+  <stop stop-color="#e1eeeb"/><stop offset=".52" stop-color="#a0bbb9"/><stop offset="1" stop-color="#5c797b"/>
+ </linearGradient>
+ <linearGradient id="visor" x2="0" y2="1">
+  <stop stop-color="#263e45"/><stop offset="1" stop-color="#14252a"/>
+ </linearGradient>
+ <marker id="forecast-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="m1 1 6 3-6 3" fill="none" stroke="#98551a"/></marker>
 </defs>
 <rect x="44" y="129" width="992" height="428" rx="28" fill="url(#bg)"/>
 <rect x="51" y="137" width="978" height="412" rx="20" fill="url(#dots)"/>
@@ -40,43 +46,126 @@
  <g font-size="14" fill="#43584c">
   <text x="83" y="282">Ego vision, touch, IMU and pose</text><text x="83" y="303">describe the robot and its scene.</text>
   <text x="777" y="237">Anticipate contact and how<tspan x="777" dy="20">the scene will change.</tspan></text>
-  <text x="777" y="452">Generate and control<tspan x="777" dy="20">physically plausible motion.</tspan></text>
+  <text x="777" y="452">Generate and control<tspan x="777" dy="20">contact-aware finger motion.</tspan></text>
  </g>
- <path d="m347 369 185-76 191 81-184 82z" fill="#dfeadf" stroke="#9bb2a3"/>
- <path d="m393 350 191 83m-144-102 189 82m-143-101 191 81m-282-5 186-76m-140 95 187-77m-140 97 187-79" fill="none" stroke="#a9bdb0" opacity=".55"/>
+ <g stroke="#537368" stroke-width=".85" stroke-linejoin="round">
+  <path d="m347 369 185-76 191 81-184 82v13l184-82v-13m-184 82-192-87v13l192 87" fill="#9db4a6"/>
+  <path d="m347 369 185-76 191 81-184 82z" fill="#dfeadf"/>
+  <path d="m347 369 185-76v-99l-185 76z" fill="#d5e2d8"/>
+  <path d="m532 293 191 81v-99l-191-81z" fill="#c7d9cf"/>
+  <path d="M347 270l185-76 191 81" fill="none" stroke="#728f81"/>
+  <path d="m373 289 117-48v38l-117 48z" fill="#b9cec1"/>
+  <path d="m391 290 80-33m-80 47 80-33" fill="none" stroke="#536e63"/>
+  <path d="m585 247 93 40v35l-93-40z" fill="#aac2b2"/>
+  <path d="m601 269 62 27m-31-41v47" fill="none" stroke="#5a796d"/>
+  <path d="m393 350 191 83m-144-102 189 82m-143-101 191 81m-282-5 186-76m-140 95 187-77m-140 97 187-79" fill="none" opacity=".5"/>
+  <!-- One workbench with a continuous work surface. -->
+  <path d="M568 358v51m61-23v41m72-70v40" fill="none" stroke="#81988a" stroke-width="4" stroke-linecap="round"/>
+  <path d="m555 351 94-39 60 27-94 41z" fill="#849e90"/>
+  <path d="m555 351 60 29v8l-60-29z" fill="#48665a"/>
+  <path d="m615 380 94-41v8l-94 41z" fill="#38564a"/>
+  <path d="m568 349 42-17 31 13-41 18z" fill="#aabbb0" stroke="#c3d3c9"/>
+  <path d="m574 350 36-14 24 10-35 15z" fill="none" stroke="#98551a" stroke-opacity=".8" stroke-dasharray="3 3"/>
+  <path d="m629 333 22-9 17 7-22 10z" fill="#29443e" stroke="#87b1a0"/>
+  <path d="m635 333 17-7m-13 9 17-7m-13 9 17-7m-18 2 12 5" stroke="#dfae80" stroke-width="1"/>
+  <path d="m645 350 29-12 17 7-28 13zm0 0v5l18 8 28-13v-5" fill="#54758a" stroke="#a2bcc9"/>
+  <path d="m653 350 7-3m1 6 7-3m1 5 7-3" stroke="#f2c898" stroke-width="2" stroke-linecap="round"/>
+  <path d="m611 366 23-10m-18 14 22-10" stroke="#405b52" stroke-width="2.2" stroke-linecap="round"/>
+ </g>
+ <g stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wall-mounted tool rack -->
+  <path d="m360 287 42-17v48l-42 17z" fill="#253d35" stroke="#739085"/>
+  <path d="m367 297 28-11m-28 23 28-11m-28 23 28-11" stroke="#78958a" opacity=".45"/>
+  <path d="M371 295v15l4 3m8-24v17m8-20v11l4 2" stroke="#3b554a" stroke-width="2"/>
+  <circle cx="383" cy="288" r="3" fill="#edbc88"/>
+  <!-- Storage cabinet and parts bins -->
+  <path d="m358 342 30-12 29 12-30 13z" fill="#758e80" stroke="#8ea89a"/>
+  <path d="M358 342v22l29 13v-22z" fill="#425c51" stroke="#8ea89a"/>
+  <path d="m387 355 30-13v23l-30 12z" fill="#344c41" stroke="#8ea89a"/>
+  <path d="m362 352 21 9m-21 0 21 9m-14-13 7 3" stroke="#8ea89a"/>
+  <path d="m362 337 11-5 10 4-11 5zm18-7 10-4 11 4-11 5z" fill="#70a5a8"/>
+  <path d="m362 337 10 4 11-5v5l-11 5-10-4zm18-7 10 5 11-5v5l-11 5-10-5z" fill="#4f777a"/>
+  <!-- Sensor monitor with three diagnostic traces -->
+  <path d="m546 223 65 26v39l-65-27z" fill="#223f37" stroke="#8da99a"/>
+  <path d="m550 229 57 23v29l-57-23z" fill="#2d4c43"/>
+  <path d="m554 246 8 3 4-4 5 11 5-4 10 4" fill="none" stroke="#196848"/>
+  <path d="m554 253 10 4 5-2 6 7 9 2" fill="none" stroke="#98551a"/>
+  <path d="m586 253 17 7m-17-3 17 7m-17-3 17 7" stroke="#315d83" opacity=".8"/>
+  <!-- Floor object, cable and robot contact pad -->
+  <ellipse cx="470" cy="402" rx="34" ry="12" fill="#192c27" opacity=".45"/>
+  <path d="m485 409 24-10 22 9-24 10z" fill="#648b82" stroke="#8aaca1"/>
+  <path d="m485 409 22 9 24-10v6l-24 10-22-9z" fill="#3f6159" stroke="#8aaca1"/>
+  <path d="M530 414q21 15 43-7" fill="none" stroke="#c09b72" stroke-width="1.4" opacity=".75"/>
+ </g>
  <path d="M316 254h33l52 58" fill="none" stroke="#196848" stroke-dasharray="4 5"/>
- <path d="M756 218h-48l-50 78" fill="none" stroke="#98551a" stroke-dasharray="4 5"/>
+ <path d="M756 218h-48l-44 122" fill="none" stroke="#98551a" stroke-dasharray="4 5"/>
  <path d="M756 426h-31l-78-46" fill="none" stroke="#315d83" stroke-dasharray="4 5"/>
- <path d="M464 245 576 296 576 349Z" fill="#196848" fill-opacity=".08" stroke="#196848" stroke-opacity=".45" stroke-dasharray="4 5"/>
- <use href="#cube" x="576" y="296"/>
- <use href="#cube" x="632" y="256" opacity=".22"/>
- <g stroke="#4b7694" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none">
-   <path d="m438 344-18 32-9 33h-12m53-65 19 27 6 30h14"/>
-   <path d="m426 285-18 25 4 33m48-58 25 30 47 23"/>
+ <path d="M484 241 590 319 583 350Z" fill="#196848" fill-opacity=".08" stroke="#196848" stroke-opacity=".45" stroke-dasharray="4 5"/>
+ <g transform="translate(16 0)">
+ <g id="connector" stroke-linejoin="round">
+  <path d="M558 330l12-6 13 5-12 6z" fill="#98551a" stroke="#f6d8b6"/>
+  <path d="M558 330v10l13 6v-11z" fill="#a9784d" stroke="#98551a"/>
+  <path d="m571 335 12-6v10l-12 7z" fill="#795f49" stroke="#98551a"/>
+  <path d="m583 331 5-2m-5 6 5-2m-5 6 5-2" stroke="#efcd96" stroke-width="1.5"/>
  </g>
- <g fill="#789cad" stroke="#355c71" stroke-width="2">
-   <rect x="425" y="263" width="40" height="84" rx="14"/>
-   <rect x="421" y="224" width="48" height="35" rx="11"/>
-   <circle cx="420" cy="376" r="6"/><circle cx="471" cy="371" r="6"/>
-   <circle cx="485" cy="315" r="6"/>
  </g>
- <rect x="445" y="235" width="20" height="14" rx="4" fill="#e1efe4" stroke="#196848" stroke-width="2"/>
- <circle cx="457" cy="242" r="3" fill="#a7f3d9"/>
- <rect x="437" y="291" width="14" height="18" rx="3" fill="#d9e8eb" stroke="#315d83"/>
- <path d="m532 338 10 3m-8-8 10 4" stroke="#98551a" stroke-width="3" stroke-linecap="round"/>
- <path d="M501 357q35 16 67-10" fill="none" stroke="#315d83" stroke-width="2" stroke-dasharray="5 5"/>
+ <path d="M601 332Q619 321 640 345" fill="none" stroke="#98551a" stroke-width="1.2" stroke-dasharray="3 4" marker-end="url(#forecast-arrow)"/>
+ <g transform="translate(84 20)" fill="#98551a" fill-opacity=".11" stroke="#98551a" stroke-width="1.1" stroke-dasharray="2 2" stroke-linejoin="round">
+  <path d="M558 330l12-6 13 5-12 6zM558 330v10l13 6v-11m0 11 12-7v-10m0 2 5-2m-5 6 5-2m-5 6 5-2"/>
+ </g>
+ <g font-size="12" fill="#98551a">
+  <text x="669" y="366">t + Δt</text>
+  <text x="605" y="343">t</text>
+ </g>
+ <g transform="translate(28 0)">
+ <ellipse cx="454" cy="404" rx="53" ry="16" fill="#152622" opacity=".5"/>
+ <g stroke-linecap="round" stroke-linejoin="round">
+  <path d="m434 337-12 29-6 31m37-59 16 27 3 32m-51-113-15 24 1 26m51-48 26 31 34 21" fill="none" stroke="#263a40" stroke-width="16"/>
+  <path d="m433 338-10 26m-2 7-6 23m39-56 13 25m3 8 2 23m-52-109-12 20m-2 7 1 19m52-45 22 27m8 6 25 17" fill="none" stroke="url(#armor)" stroke-width="11"/>
+  <path d="M416 396l-14 3-4 6h20l5-5m49-4 15 1 6 5-3 4h-22l-4-5" fill="url(#armor)" stroke="#bdd3d0" stroke-width="1.5"/>
+  <path d="m426 322 34-1-6 18h-23z" fill="#49666b" stroke="#a5c4c2" stroke-width="1.4"/>
+  <path d="m428 267 24-2 13 13-6 32-11 11h-16l-13-13-2-26z" fill="url(#armor)" stroke="#c6dad7" stroke-width="1.4"/>
+  <path d="m427 279 16-3 13 6-4 16-10 7-12-5z" fill="#304b51"/>
+  <path d="m433 286 9-2 8 3" stroke="#196848" fill="none" stroke-width="1.6"/>
+  <path d="M429 312h21m-19 4h17" stroke="#314c51" stroke-width="1"/>
+  <path d="M441 253v15" stroke="#4a666b" stroke-width="11"/>
+  <path d="m427 225 23-3 12 8 3 20-11 10-25-1-10-10 1-15z" fill="url(#armor)" stroke="#c6dad7" stroke-width="1.5"/>
+  <path d="m429 233 22-4 11 6 1 11-12 6-22-2-6-7z" fill="url(#visor)"/>
+  <circle cx="453" cy="239" r="4" fill="#172b2b" stroke="#196848" stroke-width="1.5"/>
+  <circle cx="454" cy="238" r="1.4" fill="#e1f9e9"/>
+  <g fill="#304b51" stroke="#bacfce" stroke-width="1.3">
+   <circle cx="419" cy="284" r="6"/><circle cx="460" cy="284" r="6"/><circle cx="484" cy="317" r="5.5"/>
+   <circle cx="422" cy="366" r="5"/><circle cx="469" cy="366" r="5"/>
+  </g>
+ </g>
+ <g stroke-linecap="round" stroke-linejoin="round">
+  <path d="m528 334 9 2m-9 5 9 1" stroke="#20353a" stroke-width="5"/>
+  <path d="m533 333 8-4 7 1 5 7-5 7-10 1-5-5z" fill="url(#armor)" stroke="#c6dad7" stroke-width="1.2"/>
+  <path d="m538 336 5-2 5 3-3 4h-6z" fill="#36535a"/>
+  <path d="M545 331l4-8 6-2 5 8M544 342l6 5 5-1 3-5" fill="none" stroke="#243b40" stroke-width="5.2"/>
+  <path d="M546 330l3-6 6-2 4 6M545 343l5 4 5-1 2-4" fill="none" stroke="url(#armor)" stroke-width="2.8"/>
+  <path d="M549 332l5 2 1 3m-7-2 5 3-1 3m-6-3 4 3-1 2" fill="none" stroke="#a5c4c2" stroke-width="1.6"/>
+  <g fill="#58777d" stroke="#d5e7e2" stroke-width=".65">
+   <circle cx="549" cy="324" r="1.7"/><circle cx="555" cy="322" r="1.6"/>
+   <circle cx="550" cy="347" r="1.6"/><circle cx="555" cy="346" r="1.5"/>
+  </g>
+ </g>
+ <path d="M500 357q26 14 56-12" fill="none" stroke="#315d83" stroke-width="2" stroke-dasharray="5 5"/>
  <g font-size="13">
    <text x="411" y="212" fill="#196848">Ego camera</text>
    <text x="362" y="274" fill="#315d83">IMU + pose</text>
    <path d="m412 277 25 17" fill="none" stroke="#315d83" stroke-width="1"/>
-   <text x="504" y="310" fill="#98551a">Tactile</text>
-   <path d="m524 314 10 16" fill="none" stroke="#98551a" stroke-width="1"/>
+   <text x="505" y="300" fill="#98551a">Tactile</text>
+   <path d="m554 304 6 21" fill="none" stroke="#98551a" stroke-width="1"/>
  </g>
- <circle cx="568" cy="347" r="7" fill="#98551a"/>
- <circle cx="568" cy="347" r="13" fill="none" stroke="#98551a" opacity=".65">
+ <g fill="#c27a36">
+  <circle cx="559" cy="330" r="2.6"/>
+  <circle cx="558" cy="341" r="2.6"/>
+ </g>
+ <ellipse cx="559" cy="335.5" rx="5" ry="9" fill="none" stroke="#98551a" opacity=".65">
   <animate attributeName="opacity" values=".65;.25;.65" dur="3s" repeatCount="indefinite"/>
- </circle>
- <text x="550" y="378" font-size="13" fill="#98551a">Contact</text>
+ </ellipse>
+ </g>
  <path d="M887 493 V515 Q887 532 870 532 H206 Q189 532 189 515 V323" fill="none" stroke="#196848" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
 </g>
 </svg>
