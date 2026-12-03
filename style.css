@@ -64,3 +64,12 @@ main [id]{scroll-margin-top:82px}
 @media (max-width: 720px) {
   .research-visual { max-width: 440px; }
 }
+
+.research-visual-dark,
+:root[data-theme="dark"] .research-visual-light {
+  display: none;
+}
+
+:root[data-theme="dark"] .research-visual-dark {
+  display: block;
+}

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="992" height="428" viewBox="44 129 992 428" role="img" aria-labelledby="title desc">
+<title id="title">Physical AI — from observation to contact</title>
+<desc id="desc">Three research directions illustrated through one hand–object interaction. A humanoid robot observes through a head-mounted ego camera, fingertip tactile sensors, IMU and body pose, embodied world models forecast contact, and human motion research generates and controls the reach.</desc>
+<defs>
+ <radialGradient id="bg"><stop stop-color="#eef4e9"/><stop offset="1" stop-color="#fafbf7"/></radialGradient>
+ <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#708779" opacity=".13"/></pattern>
+ <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="m1 1 6 3-6 3" fill="none" stroke="#196848"/></marker>
+ <g id="cube"><path d="m0 15 34-15 34 15-34 16z" fill="#98551a"/><path d="M0 15v38l34 16V31z" fill="#cb8f57"/><path d="M34 31l34-16v38L34 69z" fill="#966144"/></g>
+</defs>
+<rect x="44" y="129" width="992" height="428" rx="28" fill="url(#bg)"/>
+<rect x="51" y="137" width="978" height="412" rx="20" fill="url(#dots)" stroke="#c7d5ca"/>
+<g font-family="system-ui,sans-serif" fill="#202d28">
+ <g fill="#f8faf5" stroke="#aebfb0">
+  <rect x="62" y="177" width="254" height="143" rx="14"/>
+  <rect x="756" y="147" width="262" height="131" rx="14"/>
+  <rect x="756" y="362" width="262" height="131" rx="14"/>
+ </g>
+ <g font-size="13" font-weight="700" letter-spacing="2">
+  <text x="83" y="206" fill="#196848">PERCEIVE</text>
+  <text x="777" y="176" fill="#98551a">FORECAST</text>
+  <text x="777" y="391" fill="#315d83">ACT</text>
+ </g>
+ <g fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+  <g stroke="#196848" transform="translate(281 202) scale(.55) translate(-162 -210)">
+   <path d="M140 210q22-26 44 0-22 26-44 0Z"/><circle cx="162" cy="210" r="6"/>
+  </g>
+  <g stroke="#98551a" transform="translate(982 172) scale(.65) translate(-480 -210)">
+   <path d="M462 218l12-10 13 5 11-14m-9 0h9v9" stroke-dasharray="4 4"/>
+  </g>
+  <g stroke="#315d83" transform="translate(982 387) scale(.65) translate(-798 -210)">
+   <path d="M777 223l13-18 14 8 12-13"/><circle cx="790" cy="205" r="3" fill="#f8faf5"/>
+   <rect x="814" y="189" width="10" height="10" rx="2" fill="#98551a" stroke="none"/>
+  </g>
+ </g>
+ <g font-size="17" font-weight="650">
+  <text x="83" y="234">Egocentric<tspan x="83" dy="21">Multimodal Learning</tspan></text>
+  <text x="777" y="207">Embodied AI &amp; World Models</text>
+  <text x="777" y="422">Human Motion &amp; Interaction</text>
+ </g>
+ <g font-size="14" fill="#405a4d">
+  <text x="83" y="282">Ego vision, touch, IMU and pose</text><text x="83" y="303">describe the robot and its scene.</text>
+  <text x="777" y="237">Anticipate contact and how<tspan x="777" dy="20">the scene will change.</tspan></text>
+  <text x="777" y="452">Generate and control<tspan x="777" dy="20">physically plausible motion.</tspan></text>
+ </g>
+ <path d="m347 369 185-76 191 81-184 82z" fill="#dfeadf" stroke="#9bb2a3"/>
+ <path d="m393 350 191 83m-144-102 189 82m-143-101 191 81m-282-5 186-76m-140 95 187-77m-140 97 187-79" fill="none" stroke="#a9bdb0" opacity=".55"/>
+ <path d="M316 254h33l52 58" fill="none" stroke="#196848" stroke-dasharray="4 5"/>
+ <path d="M756 218h-48l-50 78" fill="none" stroke="#98551a" stroke-dasharray="4 5"/>
+ <path d="M756 426h-31l-78-46" fill="none" stroke="#315d83" stroke-dasharray="4 5"/>
+ <path d="M464 245 576 296 576 349Z" fill="#196848" fill-opacity=".08" stroke="#196848" stroke-opacity=".45" stroke-dasharray="4 5"/>
+ <use href="#cube" x="576" y="296"/>
+ <use href="#cube" x="632" y="256" opacity=".22"/>
+ <g stroke="#4b7694" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none">
+   <path d="m438 344-18 32-9 33h-12m53-65 19 27 6 30h14"/>
+   <path d="m426 285-18 25 4 33m48-58 25 30 47 23"/>
+ </g>
+ <g fill="#789cad" stroke="#355c71" stroke-width="2">
+   <rect x="425" y="263" width="40" height="84" rx="14"/>
+   <rect x="421" y="224" width="48" height="35" rx="11"/>
+   <circle cx="420" cy="376" r="6"/><circle cx="471" cy="371" r="6"/>
+   <circle cx="485" cy="315" r="6"/>
+ </g>
+ <rect x="445" y="235" width="20" height="14" rx="4" fill="#e1efe4" stroke="#196848" stroke-width="2"/>
+ <circle cx="457" cy="242" r="3" fill="#a7f3d9"/>
+ <rect x="437" y="291" width="14" height="18" rx="3" fill="#d9e8eb" stroke="#315d83"/>
+ <path d="m532 338 10 3m-8-8 10 4" stroke="#98551a" stroke-width="3" stroke-linecap="round"/>
+ <path d="M501 357q35 16 67-10" fill="none" stroke="#315d83" stroke-width="2" stroke-dasharray="5 5"/>
+ <g font-size="12">
+   <text x="411" y="212" fill="#196848">Ego camera</text>
+   <text x="362" y="274" fill="#315d83">IMU + pose</text>
+   <path d="m412 277 25 17" fill="none" stroke="#315d83" stroke-width="1"/>
+   <text x="504" y="310" fill="#98551a">Tactile</text>
+   <path d="m524 314 10 16" fill="none" stroke="#98551a" stroke-width="1"/>
+ </g>
+ <circle cx="568" cy="347" r="7" fill="#98551a"/>
+ <circle cx="568" cy="347" r="13" fill="none" stroke="#98551a" opacity=".65">
+  <animate attributeName="opacity" values=".65;.25;.65" dur="3s" repeatCount="indefinite"/>
+ </circle>
+ <text x="550" y="378" font-size="13" fill="#98551a">Contact</text>
+ <path d="M887 493 V515 Q887 532 870 532 H206 Q189 532 189 515 V323" fill="none" stroke="#196848" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
+</g>
+</svg>
