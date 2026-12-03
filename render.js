@@ -122,3 +122,29 @@ function markCurrentSection() {
 window.addEventListener('scroll', markCurrentSection, {passive:true});
 window.addEventListener('resize', markCurrentSection);
 markCurrentSection();
+
+const themeToggle = document.querySelector('.theme-toggle');
+if (themeToggle) {
+  const applyTheme = dark => {
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    themeToggle.setAttribute('aria-pressed', String(dark));
+  };
+
+  let savedTheme;
+  try {
+    savedTheme = localStorage.getItem('homepage-theme');
+  } catch {
+    // Storage may be disabled in the browser.
+  }
+  applyTheme(savedTheme === 'dark');
+  themeToggle.hidden = false;
+  themeToggle.addEventListener('click', () => {
+    const dark = themeToggle.getAttribute('aria-pressed') !== 'true';
+    applyTheme(dark);
+    try {
+      localStorage.setItem('homepage-theme', dark ? 'dark' : 'light');
+    } catch {
+      // The current selection remains active for this page.
+    }
+  });
+}

@@ -20,3 +20,31 @@ nav div a{color:var(--ink);padding:4px 0;border-bottom:2px solid transparent}
 nav div a[aria-current="location"]{color:var(--green);border-bottom-color:currentColor}
 main [id]{scroll-margin-top:82px}
 @media(max-width:560px){nav{flex-wrap:wrap;gap:2px;padding:8px 0}nav div{width:100%;gap:clamp(8px,3vw,16px);flex-wrap:wrap}main [id]{scroll-margin-top:100px}}
+
+.links a, .theme-toggle {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  color: var(--green);
+  background: var(--paper);
+}
+.links a:first-child { color: var(--green); background: var(--paper); }
+.theme-toggle { cursor: pointer; width: 34px; height: 34px; }
+.theme-toggle[hidden] { display: none; }
+.theme-toggle svg { width: 17px; height: 17px; }
+.links a:hover, .theme-toggle:hover { border-color: var(--green); }
+.links a:focus-visible, .theme-toggle:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: #e5ede7;
+  --green: #98d6ac;
+  --rule: #46564e;
+  --paper: #1b2420;
+}
+:root[data-theme="dark"] #venues span { background: #263b30; }
+:root[data-theme="dark"] :is(#filters, .map-controls) button[aria-pressed="true"] { color: #1b2420; }
+:root[data-theme="dark"] .theme-toggle { background: #304839; }
