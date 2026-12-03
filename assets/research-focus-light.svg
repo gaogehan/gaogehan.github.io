@@ -8,7 +8,7 @@
  <g id="cube"><path d="m0 15 34-15 34 15-34 16z" fill="#98551a"/><path d="M0 15v38l34 16V31z" fill="#cb8f57"/><path d="M34 31l34-16v38L34 69z" fill="#966144"/></g>
 </defs>
 <rect x="44" y="129" width="992" height="428" rx="28" fill="url(#bg)"/>
-<rect x="51" y="137" width="978" height="412" rx="20" fill="url(#dots)" stroke="#c7d5ca"/>
+<rect x="51" y="137" width="978" height="412" rx="20" fill="url(#dots)"/>
 <g font-family="system-ui,sans-serif" fill="#202d28">
  <g fill="#f8faf5" stroke="#aebfb0">
   <rect x="62" y="177" width="254" height="143" rx="14"/>

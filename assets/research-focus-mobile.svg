@@ -6,7 +6,7 @@
  <g id="cube"><path d="m0 15 34-15 34 15-34 16z" fill="#f3c88d"/><path d="M0 15v38l34 16V31z" fill="#cb8f57"/><path d="M34 31l34-16v38L34 69z" fill="#966144"/></g>
 </defs>
 <rect width="348" height="642" rx="22" fill="url(#bg)"/>
-<rect x="6" y="6" width="336" height="630" rx="17" fill="url(#dots)" stroke="#335047"/>
+<rect x="6" y="6" width="336" height="630" rx="17" fill="url(#dots)"/>
 <g font-family="system-ui,sans-serif" fill="#ecf4eb">
 <g transform="translate(-254 -146) scale(.8)"> <path d="m347 369 185-76 191 81-184 82z" fill="#1c3c35" stroke="#42645a"/>
  <path d="m393 350 191 83m-144-102 189 82m-143-101 191 81m-282-5 186-76m-140 95 187-77m-140 97 187-79" fill="none" stroke="#3a5e52" opacity=".55"/>
