@@ -82,3 +82,63 @@ section.focus {
 @media (min-width: 721px) {
   .research-visual { max-width: 850px; }
 }
+
+.focus, #news { position: relative; }
+
+.poem-note {
+  position: absolute;
+  top: 17px;
+  z-index: 2;
+}
+.poem-note--left, .poem-note--right { right: 0; }
+
+.poem-note summary {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  margin: 0;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--green);
+  font: 16px/1 "Songti SC", "Noto Serif CJK SC", serif;
+  list-style: none;
+}
+.poem-note summary::-webkit-details-marker { display: none; }
+.poem-note summary:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+
+.poem-card {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: min(310px, calc(100vw - 40px));
+  margin: 0;
+  padding: 16px 18px;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 8px 24px #101a1829;
+}
+.poem-note details[open] + .poem-card { display: block; }
+@media (hover: hover) {
+  .poem-note:hover .poem-card { display: block; }
+}
+.poem-card blockquote { margin: 0; }
+.poem-card p { margin: 0 0 10px; font-size: 14px; }
+.poem-card p[lang="zh-Hans"] { font: 18px/1.7 "Songti SC", "Noto Serif CJK SC", serif; }
+.poem-card figcaption { font-size: 12px; color: var(--ink); }
+
+@media (min-width: 1060px) {
+  .poem-note--left { left: -36px; right: auto; top: 54px; }
+  .poem-note--right { right: -36px; top: 60px; }
+  .poem-note--left .poem-card { left: 0; right: auto; }
+}
+
+#experience, #publications, #places { position: relative; }
+
+@media (max-width: 1059px) {
+  .poem-note--publications, .poem-note--places { top: 61px; }
+}
