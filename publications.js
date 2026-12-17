@@ -6,7 +6,7 @@ const publications = [
     "page": "https://openreview.net/forum?id=D0VQmBqnwl",
     "pdf": "https://openreview.net/pdf?id=D0VQmBqnwl",
     "image": "assets/setmimic-experiments.png",
-    "topic": "Motion & gestures",
+    "topic": "Humanoid Robotics",
     "authors": "<strong>Gaoge Han</strong>, Yongkang Cheng, Siwen Wang, Xilang Zeng, Shaoli Huang, Fakhri Karray, Mingming Gong, Tongliang Liu"
   },
   {
@@ -17,7 +17,7 @@ const publications = [
     "pdf": "https://openreview.net/pdf?id=jQagboByhg",
     "page": "https://openreview.net/forum?id=jQagboByhg",
     "image": "assets/speakingrobot-experiments.png",
-    "topic": "Motion & gestures"
+    "topic": "Humanoid Robotics"
   },
   {
     "title": "Ego-HMB: Human Motion Bridging from Egocentric Images via A Motion Bridge Diffusion Model",
