@@ -42,9 +42,11 @@ for (const paper of publications) {
     img.src = paper.image;
   }
   const body = add(row, 'div');
-  add(body, 'small', paper.conference_short);
+  const venueBadge = add(body, 'span');
+  venueBadge.className = 'paper-venue';
+  venueBadge.textContent = paper.conference_short;
   add(body, 'h3').textContent = paper.title;
-  add(body, 'p', paper.authors);
+  add(body, 'p', paper.authors).className = 'paper-authors';
   add(body, 'p', paper.conference);
   if (paper.notes) add(body, 'p', paper.notes);
   for (const [field, label] of Object.entries({pdf:'PDF',code:'Code',page:'Publication',bibtex:'BibTeX'})) {

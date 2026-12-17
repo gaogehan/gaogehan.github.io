@@ -142,3 +142,67 @@ section.focus {
 @media (max-width: 1059px) {
   .poem-note--publications, .poem-note--places { top: 61px; }
 }
+
+.paper-venue {
+  display: inline-block;
+  margin-bottom: 6px;
+  padding: 4px 11px;
+  border-radius: 6px;
+  background: #19583f;
+  color: #fff;
+  font: 700 0.875rem/1.4 system-ui, sans-serif;
+  letter-spacing: 0.025em;
+}
+
+:root[data-theme="dark"] .paper-venue {
+  background: #a8ddbe;
+  color: #163b2b;
+}
+
+.paper-authors strong {
+  padding: 1px 4px;
+  border-radius: 4px;
+  background: #d9eee1;
+  color: #174c35;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+:root[data-theme="dark"] .paper-authors strong {
+  background: #294e3e;
+  color: #d8f6e5;
+}
+
+.academic-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+  padding: 6px 13px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: #e6f1e8;
+  color: #19583f;
+  font: 650 0.8rem/1.5 system-ui, sans-serif;
+  text-decoration: none;
+}
+
+.academic-badge::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  flex: none;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.academic-badge:hover,
+.academic-badge:focus-visible {
+  border-color: currentColor;
+  text-decoration: none;
+}
+
+:root[data-theme="dark"] .academic-badge {
+  background: #294e3e;
+  color: #d8f6e5;
+}
