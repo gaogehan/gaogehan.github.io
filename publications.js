@@ -1,5 +1,25 @@
 const publications = [
   {
+    "title": "SetMimic: Policy-in-the-Loop Interpretation of Motion Intent for Humanoid Imitation from Imperfect Motion References",
+    "conference_short": "ICLR 2027",
+    "conference": "International Conference on Learning Representations",
+    "page": "https://openreview.net/forum?id=D0VQmBqnwl",
+    "pdf": "https://openreview.net/pdf?id=D0VQmBqnwl",
+    "image": "assets/setmimic-experiments.png",
+    "topic": "Motion & gestures",
+    "authors": "<strong>Gaoge Han</strong>, Yongkang Cheng, Siwen Wang, Xilang Zeng, Shaoli Huang, Fakhri Karray, Mingming Gong, Tongliang Liu"
+  },
+  {
+    "title": "SpeakingRobot: Semantic-Event-Driven Robot-Space Co-Speech Generation with Lower-Body Coordination",
+    "authors": "Yongkang Cheng, <strong>Gaoge Han</strong>, Jiaxin Huang, JIDONG MEI, Shaoli Huang, Mingming Gong",
+    "conference_short": "ICLR 2027",
+    "conference": "International Conference on Learning Representations",
+    "pdf": "https://openreview.net/pdf?id=jQagboByhg",
+    "page": "https://openreview.net/forum?id=jQagboByhg",
+    "image": "assets/speakingrobot-experiments.png",
+    "topic": "Motion & gestures"
+  },
+  {
     "title": "Ego-HMB: Human Motion Bridging from Egocentric Images via A Motion Bridge Diffusion Model",
     "authors": "<strong>Gaoge Han</strong>, Yongkang Cheng, Shaoli Huang, Jing Zhang, Mingming Gong, Fakhri Karray, Tongliang Liu",
     "conference_short": "NeurIPS 2026",

@@ -1,5 +1,9 @@
 const news = [
   {
+    "date": "Dec 2026",
+    "text": "Two papers accepted to ICLR 2027: <a href=\"https://openreview.net/forum?id=D0VQmBqnwl\">SetMimic</a> and <a href=\"https://openreview.net/forum?id=jQagboByhg\">SpeakingRobot</a>."
+  },
+  {
     "date": "Sep 2026",
     "text": "One paper accepted to the NeurIPS 2026 Main Conference."
   },

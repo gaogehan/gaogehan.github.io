@@ -12,7 +12,7 @@ news.forEach((entry, index) => {
 });
 document.getElementById('archive').hidden = news.length <= 3;
 
-document.getElementById('count').textContent = '7 first-author papers';
+document.getElementById('count').textContent = '8 first-author papers';
 const venues = new Map();
 for (const paper of publications) {
   const venue = paper.conference_short.replace(/\s+\d{4}$/, '');
